@@ -1,0 +1,310 @@
+andreas@MSI:~/sui_workshop/Pertama/RAJASOLO$ sui client publish --gas-budget 100000000
+INCLUDING DEPENDENCY MoveStdlib
+INCLUDING DEPENDENCY Sui
+BUILDING rajasolo
+warning[W04037]: deprecated usage
+   ┌─ ./sources/rajasolo.move:10:42
+   │
+10 │     let (treasury_cap, metadata) = coin::create_currency(
+   │                                          ^^^^^^^^^^^^^^^ The function 'sui::coin::create_currency' is deprecated: Use `coin_registry::new_currency_with_otw` instead
+   │
+   = This warning can be suppressed with '#[allow(deprecated_usage)]' applied to the 'module' or module member ('const', 'fun', or 'struct')
+
+Transaction Digest: D7EYitCx2vRxBKCeHApTyG7ZLJaddC5oMRZrYKr9bNDD
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Transaction Data                                                                                             │
+├──────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sender: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                   │
+│ Gas Owner: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                │
+│ Gas Budget: 100000000 MIST                                                                                   │
+│ Gas Price: 1000 MIST                                                                                         │
+│ Gas Payment:                                                                                                 │
+│  ┌──                                                                                                         │
+│  │ ID: 0x2d51d4f86545737d38adaa1e3d91b8b4d1d4ed9d43a340e0bd34d313d1a87187                                    │
+│  │ Version: 739990941                                                                                        │
+│  │ Digest: H8XbGaSk2TBDuZpDJ6wM4PVSXfTNYnxA3LFaAx8fVEyf                                                      │
+│  └──                                                                                                         │
+│                                                                                                              │
+│ Transaction Kind: Programmable                                                                               │
+│ ╭──────────────────────────────────────────────────────────────────────────────────────────────────────────╮ │
+│ │ Input Objects                                                                                            │ │
+│ ├──────────────────────────────────────────────────────────────────────────────────────────────────────────┤ │
+│ │ 0   Pure Arg: Type: address, Value: "0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc" │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│ ╭─────────────────────────────────────────────────────────────────────────╮                                  │
+│ │ Commands                                                                │                                  │
+│ ├─────────────────────────────────────────────────────────────────────────┤                                  │
+│ │ 0  Publish:                                                             │                                  │
+│ │  ┌                                                                      │                                  │
+│ │  │ Dependencies:                                                        │                                  │
+│ │  │   0x0000000000000000000000000000000000000000000000000000000000000001 │                                  │
+│ │  │   0x0000000000000000000000000000000000000000000000000000000000000002 │                                  │
+│ │  └                                                                      │                                  │
+│ │                                                                         │                                  │
+│ │ 1  TransferObjects:                                                     │                                  │
+│ │  ┌                                                                      │                                  │
+│ │  │ Arguments:                                                           │                                  │
+│ │  │   Result 0                                                           │                                  │
+│ │  │ Address: Input  0                                                    │                                  │
+│ │  └                                                                      │                                  │
+│ ╰─────────────────────────────────────────────────────────────────────────╯                                  │
+│                                                                                                              │
+│ Signatures:                                                                                                  │
+│    a08Ver4OxNJEYDeCxHvQ/aHO8iE4KnjVRCboRKJnMO/U1tkZCJEvFx2oUk45ZIiBydlRsQFuZj+eVeirj7HZAA==                  │
+│                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Transaction Effects                                                                               │
+├───────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Digest: D7EYitCx2vRxBKCeHApTyG7ZLJaddC5oMRZrYKr9bNDD                                              │
+│ Status: Success                                                                                   │
+│ Executed Epoch: 995                                                                               │
+│                                                                                                   │
+│ Created Objects:                                                                                  │
+│  ┌──                                                                                              │
+│  │ ID: 0x56ffc9c52c39ee525dd3e0348b31ef21c5c7913acc1b157e364a8ff2727351fa                         │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ Version: 739990942                                                                             │
+│  │ Digest: 2RAWPUhfQU4a2jKJtZt9qomxDiqmbeCY9yUuezXEG7PS                                           │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0x64118e3142cd7ec9b9b59ed87a33966ca6dd990e906e5e480847f58c96d69fe7                         │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ Version: 739990942                                                                             │
+│  │ Digest: FChK2v6XyG4GxXiy3vEK4eb9Pcnt651CBZY1DW8gEJnR                                           │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0x87e20452916e99b6ab7e1f893ab461265b28ab9dbd5e2a114d283f23cda8b922                         │
+│  │ Owner: Immutable                                                                               │
+│  │ Version: 1                                                                                     │
+│  │ Digest: GmCS29uNGttqRJPBBDp7S1L5KJun2sGok3g3X4FUVvj                                            │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0xf4810f660ac8ce26d49553a7cbdb05cdc9e7fbd14ea68fd2f01d7b1db5437ae8                         │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ Version: 739990942                                                                             │
+│  │ Digest: EAmgAMddiejXuEZRdLYXbRPLKvtoRm4UeTbxUSB8yfPj                                           │
+│  └──                                                                                              │
+│ Mutated Objects:                                                                                  │
+│  ┌──                                                                                              │
+│  │ ID: 0x2d51d4f86545737d38adaa1e3d91b8b4d1d4ed9d43a340e0bd34d313d1a87187                         │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ Version: 739990942                                                                             │
+│  │ Digest: 6MPseEue5EuqNmFh4ADUg6CFsCgTq7daTXPovPo1fGPj                                           │
+│  └──                                                                                              │
+│ Gas Object:                                                                                       │
+│  ┌──                                                                                              │
+│  │ ID: 0x2d51d4f86545737d38adaa1e3d91b8b4d1d4ed9d43a340e0bd34d313d1a87187                         │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ Version: 739990942                                                                             │
+│  │ Digest: 6MPseEue5EuqNmFh4ADUg6CFsCgTq7daTXPovPo1fGPj                                           │
+│  └──                                                                                              │
+│ Gas Cost Summary:                                                                                 │
+│    Storage Cost: 15238000 MIST                                                                    │
+│    Computation Cost: 1000000 MIST                                                                 │
+│    Storage Rebate: 978120 MIST                                                                    │
+│    Non-refundable Storage Fee: 9880 MIST                                                          │
+│                                                                                                   │
+│ Transaction Dependencies:                                                                         │
+│    B5W8jPYhhxoLZswrEnZ6z6HUog9jwHciKTt3NEbE5p73                                                   │
+│    BSCo3dPk2mpc2eP6WtYLtdbWKMQ2xWpwjdzBhTuzcnh1                                                   │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────╮
+│ No transaction block events │
+╰─────────────────────────────╯
+
+╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Object Changes                                                                                                                  │
+├─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Created Objects:                                                                                                                │
+│  ┌──                                                                                                                            │
+│  │ ObjectID: 0x56ffc9c52c39ee525dd3e0348b31ef21c5c7913acc1b157e364a8ff2727351fa                                                 │
+│  │ Sender: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                                   │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )                                │
+│  │ ObjectType: 0x2::package::UpgradeCap                                                                                         │
+│  │ Version: 739990942                                                                                                           │
+│  │ Digest: 2RAWPUhfQU4a2jKJtZt9qomxDiqmbeCY9yUuezXEG7PS                                                                         │
+│  └──                                                                                                                            │
+│  ┌──                                                                                                                            │
+│  │ ObjectID: 0x64118e3142cd7ec9b9b59ed87a33966ca6dd990e906e5e480847f58c96d69fe7                                                 │
+│  │ Sender: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                                   │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )                                │
+│  │ ObjectType: 0x2::coin::TreasuryCap<0x87e20452916e99b6ab7e1f893ab461265b28ab9dbd5e2a114d283f23cda8b922::rajasolo::RAJASOLO>   │
+│  │ Version: 739990942                                                                                                           │
+│  │ Digest: FChK2v6XyG4GxXiy3vEK4eb9Pcnt651CBZY1DW8gEJnR                                                                         │
+│  └──                                                                                                                            │
+│  ┌──                                                                                                                            │
+│  │ ObjectID: 0xf4810f660ac8ce26d49553a7cbdb05cdc9e7fbd14ea68fd2f01d7b1db5437ae8                                                 │
+│  │ Sender: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                                   │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )                                │
+│  │ ObjectType: 0x2::coin::CoinMetadata<0x87e20452916e99b6ab7e1f893ab461265b28ab9dbd5e2a114d283f23cda8b922::rajasolo::RAJASOLO>  │
+│  │ Version: 739990942                                                                                                           │
+│  │ Digest: EAmgAMddiejXuEZRdLYXbRPLKvtoRm4UeTbxUSB8yfPj                                                                         │
+│  └──                                                                                                                            │
+│ Mutated Objects:                                                                                                                │
+│  ┌──                                                                                                                            │
+│  │ ObjectID: 0x2d51d4f86545737d38adaa1e3d91b8b4d1d4ed9d43a340e0bd34d313d1a87187                                                 │
+│  │ Sender: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                                   │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )                                │
+│  │ ObjectType: 0x2::coin::Coin<0x2::sui::SUI>                                                                                   │
+│  │ Version: 739990942                                                                                                           │
+│  │ Digest: 6MPseEue5EuqNmFh4ADUg6CFsCgTq7daTXPovPo1fGPj                                                                         │
+│  └──                                                                                                                            │
+│ Published Objects:                                                                                                              │
+│  ┌──                                                                                                                            │
+│  │ PackageID: 0x87e20452916e99b6ab7e1f893ab461265b28ab9dbd5e2a114d283f23cda8b922                                                │
+│  │ Version: 1                                                                                                                   │
+│  │ Digest: GmCS29uNGttqRJPBBDp7S1L5KJun2sGok3g3X4FUVvj                                                                          │
+│  │ Modules: rajasolo                                                                                                            │
+│  └──                                                                                                                            │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Balance Changes                                                                                   │
+├───────────────────────────────────────────────────────────────────────────────────────────────────┤
+│  ┌──                                                                                              │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ CoinType: 0x2::sui::SUI                                                                        │
+│  │ Amount: -15259880                                                                              │
+│  └──                                                                                              │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────╯
+andreas@MSI:~/sui_workshop/Pertama/RAJASOLO$ sui client call \
+  --package 0x87e20452916e99b6ab7e1f893ab461265b28ab9dbd5e2a114d283f23cda8b922 \
+  --module rajasolo \
+  --function mint \
+  --args 0x64118e3142cd7ec9b9b59ed87a33966ca6dd990e906e5e480847f58c96d69fe7 \
+         5000000000 \
+         0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc \
+  --gas-budget 50000000
+Transaction Digest: Fdh3QyEJkxUQv5usnhMDRcFfiCoS3wZ3AbjotdFQRWqz
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Transaction Data                                                                                             │
+├──────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Sender: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                   │
+│ Gas Owner: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                │
+│ Gas Budget: 50000000 MIST                                                                                    │
+│ Gas Price: 1000 MIST                                                                                         │
+│ Gas Payment:                                                                                                 │
+│  ┌──                                                                                                         │
+│  │ ID: 0x2d51d4f86545737d38adaa1e3d91b8b4d1d4ed9d43a340e0bd34d313d1a87187                                    │
+│  │ Version: 739990942                                                                                        │
+│  │ Digest: 6MPseEue5EuqNmFh4ADUg6CFsCgTq7daTXPovPo1fGPj                                                      │
+│  └──                                                                                                         │
+│                                                                                                              │
+│ Transaction Kind: Programmable                                                                               │
+│ ╭──────────────────────────────────────────────────────────────────────────────────────────────────────────╮ │
+│ │ Input Objects                                                                                            │ │
+│ ├──────────────────────────────────────────────────────────────────────────────────────────────────────────┤ │
+│ │ 0   Imm/Owned Object ID: 0x64118e3142cd7ec9b9b59ed87a33966ca6dd990e906e5e480847f58c96d69fe7              │ │
+│ │ 1   Pure Arg: Type: u64, Value: "5000000000"                                                             │ │
+│ │ 2   Pure Arg: Type: address, Value: "0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc" │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│ ╭──────────────────────────────────────────────────────────────────────────────────╮                         │
+│ │ Commands                                                                         │                         │
+│ ├──────────────────────────────────────────────────────────────────────────────────┤                         │
+│ │ 0  MoveCall:                                                                     │                         │
+│ │  ┌                                                                               │                         │
+│ │  │ Function:  mint                                                               │                         │
+│ │  │ Module:    rajasolo                                                           │                         │
+│ │  │ Package:   0x87e20452916e99b6ab7e1f893ab461265b28ab9dbd5e2a114d283f23cda8b922 │                         │
+│ │  │ Arguments:                                                                    │                         │
+│ │  │   Input  0                                                                    │                         │
+│ │  │   Input  1                                                                    │                         │
+│ │  │   Input  2                                                                    │                         │
+│ │  └                                                                               │                         │
+│ ╰──────────────────────────────────────────────────────────────────────────────────╯                         │
+│                                                                                                              │
+│ Signatures:                                                                                                  │
+│    j/Y80oQ/n4V/J477lIr+HmmCSHxc2Fr73cdfT4C25+NUcDs45sGGykX8BNNZbiJUo1tsJzCxn9hojU/DlhPxDA==                  │
+│                                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Transaction Effects                                                                               │
+├───────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Digest: Fdh3QyEJkxUQv5usnhMDRcFfiCoS3wZ3AbjotdFQRWqz                                              │
+│ Status: Success                                                                                   │
+│ Executed Epoch: 995                                                                               │
+│                                                                                                   │
+│ Created Objects:                                                                                  │
+│  ┌──                                                                                              │
+│  │ ID: 0xaf7225dd24c7c31abe7d4db1e3bf453ea9b8c3889c2adf311a1ed4c3c96add3b                         │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ Version: 739990943                                                                             │
+│  │ Digest: HUxKgNSwZAnCdgaZJXRAZDeAgzjPHd3BZtaZKZxHDf5H                                           │
+│  └──                                                                                              │
+│ Mutated Objects:                                                                                  │
+│  ┌──                                                                                              │
+│  │ ID: 0x2d51d4f86545737d38adaa1e3d91b8b4d1d4ed9d43a340e0bd34d313d1a87187                         │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ Version: 739990943                                                                             │
+│  │ Digest: 9J81WhGPnCK8H1CtHYRZjVzMiaYat14PEmVKJMUaDYVY                                           │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0x64118e3142cd7ec9b9b59ed87a33966ca6dd990e906e5e480847f58c96d69fe7                         │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ Version: 739990943                                                                             │
+│  │ Digest: kjkuG8XpBpqGgTCoEVtkDfqRdkZMvWgkdNKqqHT4Au4                                            │
+│  └──                                                                                              │
+│ Gas Object:                                                                                       │
+│  ┌──                                                                                              │
+│  │ ID: 0x2d51d4f86545737d38adaa1e3d91b8b4d1d4ed9d43a340e0bd34d313d1a87187                         │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )  │
+│  │ Version: 739990943                                                                             │
+│  │ Digest: 9J81WhGPnCK8H1CtHYRZjVzMiaYat14PEmVKJMUaDYVY                                           │
+│  └──                                                                                              │
+│ Gas Cost Summary:                                                                                 │
+│    Storage Cost: 4134400 MIST                                                                     │
+│    Computation Cost: 1000000 MIST                                                                 │
+│    Storage Rebate: 2723688 MIST                                                                   │
+│    Non-refundable Storage Fee: 27512 MIST                                                         │
+│                                                                                                   │
+│ Transaction Dependencies:                                                                         │
+│    D7EYitCx2vRxBKCeHApTyG7ZLJaddC5oMRZrYKr9bNDD                                                   │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────╮
+│ No transaction block events │
+╰─────────────────────────────╯
+
+╭────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Object Changes                                                                                                                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Created Objects:                                                                                                               │
+│  ┌──                                                                                                                           │
+│  │ ObjectID: 0xaf7225dd24c7c31abe7d4db1e3bf453ea9b8c3889c2adf311a1ed4c3c96add3b                                                │
+│  │ Sender: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                                  │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )                               │
+│  │ ObjectType: 0x2::coin::Coin<0x87e20452916e99b6ab7e1f893ab461265b28ab9dbd5e2a114d283f23cda8b922::rajasolo::RAJASOLO>         │
+│  │ Version: 739990943                                                                                                          │
+│  │ Digest: HUxKgNSwZAnCdgaZJXRAZDeAgzjPHd3BZtaZKZxHDf5H                                                                        │
+│  └──                                                                                                                           │
+│ Mutated Objects:                                                                                                               │
+│  ┌──                                                                                                                           │
+│  │ ObjectID: 0x2d51d4f86545737d38adaa1e3d91b8b4d1d4ed9d43a340e0bd34d313d1a87187                                                │
+│  │ Sender: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                                  │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )                               │
+│  │ ObjectType: 0x2::coin::Coin<0x2::sui::SUI>                                                                                  │
+│  │ Version: 739990943                                                                                                          │
+│  │ Digest: 9J81WhGPnCK8H1CtHYRZjVzMiaYat14PEmVKJMUaDYVY                                                                        │
+│  └──                                                                                                                           │
+│  ┌──                                                                                                                           │
+│  │ ObjectID: 0x64118e3142cd7ec9b9b59ed87a33966ca6dd990e906e5e480847f58c96d69fe7                                                │
+│  │ Sender: 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc                                                  │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )                               │
+│  │ ObjectType: 0x2::coin::TreasuryCap<0x87e20452916e99b6ab7e1f893ab461265b28ab9dbd5e2a114d283f23cda8b922::rajasolo::RAJASOLO>  │
+│  │ Version: 739990943                                                                                                          │
+│  │ Digest: kjkuG8XpBpqGgTCoEVtkDfqRdkZMvWgkdNKqqHT4Au4                                                                         │
+│  └──                                                                                                                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Balance Changes                                                                                      │
+├──────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│  ┌──                                                                                                 │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )     │
+│  │ CoinType: 0x2::sui::SUI                                                                           │
+│  │ Amount: -2410712                                                                                  │
+│  └──                                                                                                 │
+│  ┌──                                                                                                 │
+│  │ Owner: Account Address ( 0x463d07952626c5356522180323f85c10f03f1cb5ec0a6a80ccc2edcaeb2374dc )     │
+│  │ CoinType: 0x87e20452916e99b6ab7e1f893ab461265b28ab9dbd5e2a114d283f23cda8b922::rajasolo::RAJASOLO  │
+│  │ Amount: 5000000000                                                                                │
+│  └──                                                                                                 │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯
